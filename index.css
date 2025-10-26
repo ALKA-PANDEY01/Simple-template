@@ -1,0 +1,79 @@
+*{
+    font-family: "Roboto", sans-serif;
+    margin:0;
+}
+.hero-section{
+    height:50vh;
+    width:100%;
+    margin-top:3px;
+    background-image:url("herosectn.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.hero-section h3{
+    
+    font-family:"Pacifico";
+    text-decoration: underline;
+    text-align: center;
+    line-height: 2rem;
+    position: absolute;
+    top:50%;
+    left:25%;
+    color:maroon;
+    background-color:white;
+    border-radius:10px;
+}
+.page-bar{
+    margin-top:7px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.card{
+    color:maroon;
+
+}
+.card:hover{
+    box-shadow:0 0 10px maroon;
+}
+.btn-outline-primary:hover{
+    color:white;
+    background-color:maroon;
+    border-style: none;
+}
+
+
+.btn-outline-primary{
+    color:maroon;
+    border-color: maroon;
+}
+
+.footer{
+    position:relative;
+    top: 75px;
+    text-align: center;
+    margin-top:10px;
+    height:200px;
+    width:100%;
+    background-color: rgb(33, 39, 39);
+    color:white;
+    padding-top: 50px;
+}
+.footer i{
+    margin-right:20px;
+    margin-bottom: 10px;
+    opacity:0.5;
+}
+.footer i:hover{
+    opacity:1;
+    font-size:20px;
+}
+header{
+    position: sticky;
+    top:0;
+    z-index: 5;
+    
+}
